@@ -1,0 +1,23 @@
+# KiCad
+*-backups/
+*.kicad_prl
+*.kicad_pro
+fp-info-cache
+*.net
+*~
+_autosave-*
+*.lck
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build artifacts
+*.gcode
+*.3mf
+
+# OS
+.DS_Store
+Thumbs.db
